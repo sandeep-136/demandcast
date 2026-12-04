@@ -2,7 +2,7 @@
 
 Compare simple forecasting methods with a rolling-origin backtest: each method forecasts the next 14 days using only the data before the forecast, over and over, and is scored against what really happened.
 
-Live demo: https://forecastlab.onrender.com (free hosting: the first load after idle can take up to a minute)
+Live demo: https://forecastlab-riac.onrender.com (free hosting: the first load after idle can take up to a minute)
 
 A project by Sandeep Sagar
 
