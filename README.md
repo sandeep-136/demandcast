@@ -1,4 +1,4 @@
-# ForecastLab
+# Demandcast
 
 Compare simple forecasting methods with a rolling-origin backtest: each method forecasts the next 14 days using only the data before the forecast, over and over, and is scored against what really happened.
 
@@ -7,8 +7,8 @@ Live demo: https://forecastlab-riac.onrender.com (free hosting: the first load a
 A project by Sandeep Sagar
 
 <p>
-  <img src="docs/mobile-chart.png" alt="ForecastLab on a phone: forecast chart for a level-jump series" width="300">
-  <img src="docs/mobile-scores.png" alt="ForecastLab scores table" width="300">
+  <img src="docs/mobile-chart.png" alt="Demandcast on a phone: forecast chart for a level-jump series" width="300">
+  <img src="docs/mobile-scores.png" alt="Demandcast scores table" width="300">
 </p>
 
 ## What it does

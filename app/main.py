@@ -14,7 +14,7 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 COMMIT = (os.environ.get("RENDER_GIT_COMMIT") or "dev")[:7]
 MAX_POINTS = 1000
 
-app = FastAPI(title="ForecastLab", docs_url=None, redoc_url=None)
+app = FastAPI(title="Demandcast", docs_url=None, redoc_url=None)
 
 
 class PasteIn(BaseModel):
