@@ -11,7 +11,7 @@ A project by Sandeep Sagar
   <img src="docs/mobile-scores.png" alt="Demandcast scores table" width="300">
 </p>
 
-## What it does
+## What it is
 
 - Generates fictional daily demand series (210 days) in four patterns, all with a weekly cycle: steady, growing, a level jump in the last 45 days, and random promotion spikes.
 - Six methods, numpy only:
@@ -55,7 +55,7 @@ Read the table with care:
 - a hand-computed sMAPE value;
 - API validation for bad kinds, bad pasted text and short input.
 
-## Run it
+## How to run it
 
 ```
 pip install -r requirements.txt
